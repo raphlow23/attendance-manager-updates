@@ -1,7 +1,7 @@
 {
-    "runtime":  "3.12.10",
-    "sha256":  "093815adb5dbd4c9956c6b4858b44c2d1631d96b5083da814ca6755eb9033ad5",
-    "version":  72,
-    "signature":  "c0LFcAwONhXpFTp5dTZ2PDgSamSvto8DJ3Q5bekTJTDaP5zZBxxu4c9nemhqF2MZ63vx8Q0Miz1lVF6WShPyVkevRqPe62UM0AoC6Lmib298y2rFQKMZbwDYGoGA8d75t0bnEUKuniTyNDko4N67nk2xtt7bcmBEe1FYwklZlYlciv5AF/zTERit/Qv5MTI5AWZGSpaBNNhCsk6FfMGjAJbsVkk4z3v3W4hJsKea8ZksLtan5MEoQNvFFqX87eQdWZV+6OVE8fFSOtJZc3luq4mSbnygQZ9jHh8l2LXwl3KN789WO19gTUvO/mFEzfkfwQdduWRfTsNdivJdEMF0xUF8FWkMI04HG8Hbb2ax33Q2sIubtEn/Fh6jSF1bVH//uz7voA+jt3zhEBY1/T2V/HsG4Rz16RcUisnw3qVnuNQEcG0xdXkJilajeIO8T85/K4f4iRsBM12/Ry5NkTB7usXaTz8EOdSu9BMpVs1aqvVmNXnygQcAi4ABFhtfDna1",
-    "archive_url":  "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v72/attendance-manager-v72.zip"
+  "sha256": "898d53b3a58c7129536c792278b1c1190702829449127898c4495f8b3543e7c0",
+  "signature": "Q9qPhx0JTCDDPPOeJGEeDCYNgvIqppHW+LPjOujeS+MOZQC9Ag4XRPuyk88B6YTfpF/Znn1gEKuWXLTvdeqvOrlqtnscejYhwevs8NJWyQthW8xorCIy3/QRzNiCGlfDgFtQ3jf0/Mxoefd+uP0UdSleojL8m+z6GeCCB4CHwSPWj1aV6Kug5vzjaBi/NwqFurxGDMTnuLiP85gFmrvOgIYyftUo3X7WCYomF0IscnyqYx8gKETvSOwLeL6oIoReqZKK3vFqhmVi2FmE9GTeAhG27+tSFB4zngrr2fdPnQsOuA3+oQJUegXjGUr0ZBzVXYEpRPLyqwKM202cUi+LjUUsa1icM68KrpIsJh4hqhmDgsAa1uXnQFUxTkbC/f0UOHAWoLAVJhbBsNeSMIXIZGQ7iV0CVqhUtbYytINVOVNXlWj9cPJMKSANg8fCZ4ksBi5y3wJcg7ix8Io4xDZtINS9Y5kHcmzS771P/0yWrzVf5ExShu3yFP984ARyMrpe",
+  "version": 73,
+  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v73/attendance-manager-v73.zip",
+  "runtime": "3.12.10"
 }
