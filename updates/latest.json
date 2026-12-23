@@ -1,7 +1,7 @@
 {
-  "version": 75,
+  "sha256": "7934986e9b6756ca5ca827baddd7e44f16701a6daf56688c6ce6528605440eae",
+  "version": 100,
   "runtime": "3.12.10",
-  "signature": "KjEYtxM+Yf/hA65tuWnAADJsjUD8j+v8p64rvavhvE6WUyC3TIOr3pXSvCNOT25Q82SOz9bRfCRSxUKuC8qa/9TtPX+zFALsE5cQwAxWkMoWkCI0qVQ/zTwkC1HGjWHjG20ry+wAuU1mBUN9VqVGZ4ojQMqR8FOM40e5Dwxj3g5I1E+SaMxmGfRYEpISnw9TveiNk9EvwoZv5lZEkf0fuVFF7dsADtHK70pK5MSx7D2oHQU6Sp/FyF6F25cYHfIg7SvVAqzqnWFVkAyfEXrVQwydzf/kpBzAellWEx9LY7x5Oguo3paod4TE/OfwenMUodSy0WHSt0mwTynakxdOJrbV0W9YRD2fF+hwLIX6+w8upyPBMlb7G32QKKcI+GELA4NtUSLDz1c+wnxKWCKIeHU9Jr3MSteocS2iObqGQjRoi7VjVeYHim5oDnaVBdH/evwdae7U4gsG04Mm4KMZMPwEoEV1NaVGg8/FStWo7K9oR7MIslaMHZCiJ3synx1I",
-  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v75/attendance-manager-v75.zip",
-  "sha256": "5f87d5a6c7d726146b216ff6f49d1b036db2f3f9c1121fe49d4316f4f516d194"
+  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v100/attendance-manager-v100.zip",
+  "signature": "iHYFdUC7kH3aDtbEHX1vS4sLi0N/vvMzO7jNJvIP6ld9a49YteXVxEoIJ88XACvJBq/LaHVNkciKvf2ucIvM7xPPVSJFkNIE32FoSGXJx7iipiHhsalVxqHJNIvyMSkV3wt/uKDPSKDHmSR8eOqkwff2apuNbpJY6QFBUCkMmD9kV2QZMZWgkkwbjKVup6CNu7Em/fio28N96LTl4PS7SR58HameaoBcMQhhxL4B/j4KoRMHKCKzDe0Fj4QUfEsWvGVbEIgG97sYXz/vPrvd/s27CZLI2gmHYxCA5aHelLOxOs6vbgfprWGQgzYF/OhB3oVd2/KuhLu9a8YfUuRVVRWlmmBOPh99rcOvMHnsAl5uRoA+NmyMF/G7fcRQdPSfkPxWrXZiOccRc+YCUoPqkDoD8xECapqTYhGBN2pT7bAPPWS1tIDyq3qvThiYS5872HecJalHXanN39pHfEtB+Vgr0+VsWsq0PRBUiUJuj1JbUwdGG6tG4UwpF/+ym/f6"
 }
