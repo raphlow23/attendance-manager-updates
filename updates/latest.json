@@ -1,7 +1,7 @@
 {
-  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v102/attendance-manager-v102.zip",
+  "signature": "eOfeMrAnWEnf27a+hTUbP+IWHnORcZCSi1PyvxZx+8qM3ZRnmmDVx4T/y986w/wxu4dMNWrW6gGwzIhX3kRoTn1VOYULIaA9/A7Aeqlf9ZEEf9KUzoWa/8w601JLjaZmGT+WIkqvovqn7RiJuD6QpXoZ/gsPAzRXMKIuM36+IJmw+rh8Ai+pgFcsBa/nZc++F5V18PIFZsnp+kCGLzqSzq0q9RFzmOmj/WSbcbg6HGwTnjVIFyrf7LqPSpm2KTFm6TMkBtj63A+vZNvYP4ntJ1S3ZnC7oHih+O8aoi03AJjH/BGm9aBRJtY+gywSLNLrWgdBGybXYxN2QiAo+MK5O7qFXGU47x97ZRXJHSt6jVR48QfHv9zoWCaP0hcMtVuzJ0Mbg/Q/5Llk3h+CrsWQj1/fMWFUbjCQNZ2lJyTe1zri0fLllUeGx3FcEQYnIHdiJ5e8UuBEomOYoLzMHStlIYSnxjMfpelfb+I2SCbm2bsNZBjgTUVIg7Dtrx9hmITW",
   "runtime": "3.12.10",
-  "signature": "wAhjBkgxP3ZRAQhnZNbepQ14eJ1vjgi7++sssJogjLBdPVehdpmADmhaQH7Xu4ahmSNTB30YqrXzH84vEq587/MOjRktO4B5F2OWVQHnPi5jOVwtDrSi2xcyCNBbsZGKZ41j371pzpbNUwZmtG0B3FamU/48V1hTUS4ZYdbzGR7uiRz6ApCy1nT4mU8PKeOT83t4ecWvMMa4TZ1wQV0SpwP3pWqb0vm39DYwXjyXI+5/Wt+1nVtkP5w4YF/yUvHGtrI7DfnyAMsH9mmAZOeJC+80uwbYSLObNNUxnGFW5V/oTBiTJWls3ILLSUDXAR7TWVbeYNLWwfr7POQtdQfzNQxlqQpeEb9AFHk/uxGS4aD0R/uAblULUtfiCl9M3ZtJKtDFepAL+pooNv4CcT+h+p5Q2nuS9xDaT32+/GnwE7sYNX3Kdz2w+Yk2yNHF4FsJaPZ7kpiLhZfMsEdEOTJs/N6zN8TsAqJjtkhPov6gOqdZ3vXqS0i7qpWJCSnPP8u8",
-  "version": 102,
-  "sha256": "8b811bff033a98fdcfb78fe14f6839d13f90ccf77f4dd19102ef3695087b8b40"
+  "sha256": "00bda395fd2f4de6b07f074a057345f5097a663c8fd2b01896550261cff61115",
+  "version": 103,
+  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v103/attendance-manager-v103.zip"
 }
