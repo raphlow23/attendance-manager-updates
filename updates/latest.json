@@ -1,7 +1,7 @@
 {
-  "sha256": "ea094b7bb1c472588597445fb5a773cb4dcef1811cafb0d10d8a99099e605a40",
-  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v105/attendance-manager-v105.zip",
-  "version": 105,
   "runtime": "3.12.10",
-  "signature": "I65pElj1ZfQpBzjqe3ernntwpiqE+Z+xSt2YujuCb/wYGxqg8E5XW0I+rDgkDwbcybQmS9ixWT2bWsdvIUMJMIWzD0evPwudzAL0nIq7jcHfZ3JRwyw+RsojH343GDR5o7nKsJH8Vn6cT4aiAUcSpw2cAalm6gRt/Df87Eldz0ihCYRXIZ9lDSBy0FoDs2WbsAuuUt4YmDU+WhkvUwey737UZNmTwcg3pmY8l89bXYF4WF9o2IH0wVGbbXym4zarV3FqaCRBZ2QeEkut1sn4H81e2xUHl6rGCqGoQDsswmmn5SonkxvKhIKrM4eRexGK6zQUxK7nvgLLUKGtvfVTmq9bop80ozR+zoHju7VTwRL9PbPP8uE0wJjNiTHTHeJMxbeeX1eP5VQWTBjYcyzNU6kbyP+O8v2ngxb1CwcURuzUqyY9stsJzxQERnNbvGMceoCj49hhjNyavkEh1YNDDdqvO5No1WlPdMW8S2BAv6SmS/LjwsuZc91nKZf3MJH5"
+  "signature": "PR6BS7WvOr8ZabmlianBIDGS+1rShLdPUb2UF+WnvNgzIaf3pV0tzgUJ7JCHa5S3MZ8SgYEeO24P/ZgvUMT8302PAzoCEaOIQWulVV2eza/yXzlI2Q6rjfFb480tI7n6EuUAxIhiwIQTnVF/skZAHRJD4uf/lGmZ9GHD4GQILzhU1iwMGwiSbi/zDC+PZGw8pwdG9DTXl9QeQM/6nY3P+dosE3bV8CYxunk18OKIfSrMPQSrkJtTedlF6yyTGO+xNz4GwI2S8u49JU3flr6CO0LZWFL1rs9Wzxi8whgNtOLPYkMhioxpPB8/5sW3zqdBwznsfc17P/TAhs3KyvG3Hg0AyX4STYergsEAKP7lMyR7SMD08/eQqkoBRtRkLCB76ONxQZ26x30U0tQISRWVmvQYeytTR8tF5Rk+DFZssc8shMlrZlPhgpLiu18TjfsnnSvsKDphSCa0cuf1QHCgaIkQ0i9fUigbzKn0e668LEFj08w16WetajpI18dmxj2r",
+  "version": 106,
+  "sha256": "fd51b758c0e533d4f878b39930229ead0b26f9261864fcd665c331c61473dd22",
+  "archive_url": "https://raw.githubusercontent.com/raphlow23/attendance-manager-updates/main/updates/v106/attendance-manager-v106.zip"
 }
